@@ -13,7 +13,7 @@
       "average": 26.41,
       "highest_score": "131*",
       "best_bowling": "4/10",
-      "last_synced": "2026-11-23T17:06:56Z",
+      "last_synced": "2026-11-30T18:03:58Z",
       "leather_matches": [
         {
           "id": 27976420,
@@ -117,14 +117,35 @@
       "role": "Batsman",
       "bio": "Plays for Udhaya Cricket Club \u2014 leather-ball stats only, synced from CricHeroes.",
       "cricheroes_url": "https://cricheroes.com/player-profile/16241754/murthy",
-      "matches": 92,
-      "runs": 2049,
+      "matches": 93,
+      "runs": 2097,
       "wickets": 34,
-      "average": 28.07,
+      "average": 28.73,
       "highest_score": "82*",
       "best_bowling": "3/11",
-      "last_synced": "2026-11-23T17:07:04Z",
+      "last_synced": "2026-11-30T18:04:04Z",
       "leather_matches": [
+        {
+          "id": 28192175,
+          "date": "2026-11-29T04:37:00.000Z",
+          "ground": "Gurubwara Ocf Ground Avadi",
+          "city": "Avadi",
+          "overs": 20,
+          "tournament": "Individual Match",
+          "team_a": "Untitled Warriors 11",
+          "team_b": "Legends Cricket Club",
+          "team_a_score": "100/9",
+          "team_b_score": "101/3",
+          "result": "Legends Cricket Club won by 7 wickets",
+          "ball_type": "LEATHER",
+          "url": "https://cricheroes.com/scorecard/28192175",
+          "batting": "48* (49)",
+          "bowling": "Did not bowl",
+          "awards": [
+            "Best batter",
+            "Player of the match"
+          ]
+        },
         {
           "id": 27000810,
           "date": "2026-09-06T05:04:00.000Z",
@@ -200,24 +221,6 @@
           "batting": "11 (9)",
           "bowling": "0/20 (2 ov)",
           "awards": []
-        },
-        {
-          "id": 26330651,
-          "date": "2026-07-26T09:22:40.000Z",
-          "ground": "avadi ocf",
-          "city": "Coimbatore",
-          "overs": 18,
-          "tournament": "Individual Match",
-          "team_a": "Udhaya Cricket Club",
-          "team_b": "2025RRCC",
-          "team_a_score": "165/3",
-          "team_b_score": "101/10",
-          "result": "Udhaya Cricket Club won by 64 runs",
-          "ball_type": "LEATHER",
-          "url": "https://cricheroes.com/scorecard/26330651",
-          "batting": "8",
-          "bowling": "0/8 (1 ov)",
-          "awards": []
         }
       ]
     },
@@ -234,7 +237,7 @@
       "average": 15.67,
       "highest_score": "54*",
       "best_bowling": "0/4",
-      "last_synced": "2026-11-23T17:07:08Z",
+      "last_synced": "2026-11-30T18:04:07Z",
       "leather_matches": [
         {
           "id": 27613079,
@@ -341,7 +344,7 @@
       "average": 6.92,
       "highest_score": "30",
       "best_bowling": "2/14",
-      "last_synced": "2026-11-23T17:07:11Z",
+      "last_synced": "2026-11-30T18:04:09Z",
       "leather_matches": [
         {
           "id": 27330097,
@@ -448,7 +451,7 @@
       "average": 14.67,
       "highest_score": "20*",
       "best_bowling": "2/11",
-      "last_synced": "2026-11-23T17:07:14Z",
+      "last_synced": "2026-11-30T18:04:12Z",
       "leather_matches": [
         {
           "id": 26896109,
@@ -555,7 +558,7 @@
       "average": 12.44,
       "highest_score": "36*",
       "best_bowling": "4/22",
-      "last_synced": "2026-11-23T17:07:17Z",
+      "last_synced": "2026-11-30T18:04:15Z",
       "leather_matches": [
         {
           "id": 27152552,
@@ -662,7 +665,7 @@
       "average": 11.11,
       "highest_score": "31*",
       "best_bowling": "3/11",
-      "last_synced": "2026-11-23T17:07:20Z",
+      "last_synced": "2026-11-30T18:04:18Z",
       "leather_matches": [
         {
           "id": 27613079,
