@@ -13,7 +13,7 @@
       "average": 26.26,
       "highest_score": "131*",
       "best_bowling": "4/10",
-      "last_synced": "2026-12-07T18:10:32Z",
+      "last_synced": "2026-12-15T00:12:18Z",
       "leather_matches": [
         {
           "id": 28746713,
@@ -114,14 +114,32 @@
       "role": "Batsman",
       "bio": "Plays for Udhaya Cricket Club \u2014 leather-ball stats only, synced from CricHeroes.",
       "cricheroes_url": "https://cricheroes.com/player-profile/16241754/murthy",
-      "matches": 94,
-      "runs": 2099,
+      "matches": 95,
+      "runs": 2104,
       "wickets": 34,
-      "average": 28.36,
+      "average": 28.05,
       "highest_score": "82*",
       "best_bowling": "3/11",
-      "last_synced": "2026-12-07T18:10:37Z",
+      "last_synced": "2026-12-15T00:12:25Z",
       "leather_matches": [
+        {
+          "id": 28806502,
+          "date": "2026-12-13T02:34:27.000Z",
+          "ground": "Jai Mass Ground",
+          "city": "Avadi",
+          "overs": 20,
+          "tournament": "jai mass sunday match ",
+          "team_a": "Jai mass",
+          "team_b": "AVADI AVENGERS",
+          "team_a_score": "227/2",
+          "team_b_score": "108/10",
+          "result": "Jai mass won by 119 runs",
+          "ball_type": "LEATHER",
+          "url": "https://cricheroes.com/scorecard/28806502",
+          "batting": "5 (3)",
+          "bowling": "Did not bowl",
+          "awards": []
+        },
         {
           "id": 28746713,
           "date": "2026-12-06T04:53:42.000Z",
@@ -198,26 +216,6 @@
           "awards": [
             "Player of the match"
           ]
-        },
-        {
-          "id": 26781218,
-          "date": "2026-08-23T09:14:00.000Z",
-          "ground": "Ocf Ground",
-          "city": "Avadi",
-          "overs": 20,
-          "tournament": "Individual Match",
-          "team_a": "OCF 11",
-          "team_b": "Udhaya Cricket Club",
-          "team_a_score": "184/6",
-          "team_b_score": "132/8",
-          "result": "OCF 11 won by 52 runs",
-          "ball_type": "LEATHER",
-          "url": "https://cricheroes.com/scorecard/26781218",
-          "batting": "2 (10)",
-          "bowling": "3/35 (4 ov)",
-          "awards": [
-            "Fighter of the match"
-          ]
         }
       ]
     },
@@ -228,14 +226,32 @@
       "role": "Batsman",
       "bio": "Plays for Udhaya Cricket Club \u2014 leather-ball stats only, synced from CricHeroes.",
       "cricheroes_url": "https://cricheroes.com/player-profile/8949070/ramu",
-      "matches": 17,
-      "runs": 196,
+      "matches": 18,
+      "runs": 211,
       "wickets": 0,
-      "average": 21.78,
+      "average": 21.1,
       "highest_score": "55*",
       "best_bowling": "0/4",
-      "last_synced": "2026-12-07T18:10:40Z",
+      "last_synced": "2026-12-15T00:12:28Z",
       "leather_matches": [
+        {
+          "id": 28806502,
+          "date": "2026-12-13T02:34:27.000Z",
+          "ground": "Jai Mass Ground",
+          "city": "Avadi",
+          "overs": 20,
+          "tournament": "jai mass sunday match ",
+          "team_a": "Jai mass",
+          "team_b": "AVADI AVENGERS",
+          "team_a_score": "227/2",
+          "team_b_score": "108/10",
+          "result": "Jai mass won by 119 runs",
+          "ball_type": "LEATHER",
+          "url": "https://cricheroes.com/scorecard/28806502",
+          "batting": "15 (10)",
+          "bowling": "Did not bowl",
+          "awards": []
+        },
         {
           "id": 28746713,
           "date": "2026-12-06T04:53:42.000Z",
@@ -309,24 +325,6 @@
           "batting": "22 (25)",
           "bowling": "Did not bowl",
           "awards": []
-        },
-        {
-          "id": 26430650,
-          "date": "2026-08-02T05:17:52.000Z",
-          "ground": "Avadi Mh Ground",
-          "city": "Chennai",
-          "overs": 20,
-          "tournament": "Individual Match",
-          "team_a": "K.C.C. Avadi - MH",
-          "team_b": "Udhaya Cricket Club",
-          "team_a_score": "174/4",
-          "team_b_score": "165/6",
-          "result": "K.C.C. Avadi - MH won by 9 runs",
-          "ball_type": "LEATHER",
-          "url": "https://cricheroes.com/scorecard/26430650",
-          "batting": "18* (19)",
-          "bowling": "Did not bowl",
-          "awards": []
         }
       ]
     },
@@ -343,7 +341,7 @@
       "average": 6.92,
       "highest_score": "30",
       "best_bowling": "2/14",
-      "last_synced": "2026-12-07T18:10:43Z",
+      "last_synced": "2026-12-15T00:12:31Z",
       "leather_matches": [
         {
           "id": 28746713,
@@ -450,7 +448,7 @@
       "average": 14.67,
       "highest_score": "20*",
       "best_bowling": "2/11",
-      "last_synced": "2026-12-07T18:10:45Z",
+      "last_synced": "2026-12-15T00:12:33Z",
       "leather_matches": [
         {
           "id": 26896109,
@@ -557,7 +555,7 @@
       "average": 12.14,
       "highest_score": "36*",
       "best_bowling": "4/22",
-      "last_synced": "2026-12-07T18:10:48Z",
+      "last_synced": "2026-12-15T00:12:36Z",
       "leather_matches": [
         {
           "id": 28746713,
@@ -658,14 +656,32 @@
       "role": "All-rounder",
       "bio": "Plays for Udhaya Cricket Club \u2014 leather-ball stats only, synced from CricHeroes.",
       "cricheroes_url": "https://cricheroes.com/player-profile/8948065/saravanan-ucc",
-      "matches": 110,
-      "runs": 311,
+      "matches": 111,
+      "runs": 316,
       "wickets": 95,
-      "average": 11.11,
+      "average": 11.29,
       "highest_score": "31*",
       "best_bowling": "3/11",
-      "last_synced": "2026-12-07T18:10:51Z",
+      "last_synced": "2026-12-15T00:12:40Z",
       "leather_matches": [
+        {
+          "id": 28806502,
+          "date": "2026-12-13T02:34:27.000Z",
+          "ground": "Jai Mass Ground",
+          "city": "Avadi",
+          "overs": 20,
+          "tournament": "jai mass sunday match ",
+          "team_a": "Jai mass",
+          "team_b": "AVADI AVENGERS",
+          "team_a_score": "227/2",
+          "team_b_score": "108/10",
+          "result": "Jai mass won by 119 runs",
+          "ball_type": "LEATHER",
+          "url": "https://cricheroes.com/scorecard/28806502",
+          "batting": "5* (6)",
+          "bowling": "0/26 (2 ov)",
+          "awards": []
+        },
         {
           "id": 28746713,
           "date": "2026-12-06T04:53:42.000Z",
@@ -736,24 +752,6 @@
           "url": "https://cricheroes.com/scorecard/27330097",
           "batting": "42",
           "bowling": "2/42 (3 ov)",
-          "awards": []
-        },
-        {
-          "id": 27152552,
-          "date": "2026-09-20T05:07:35.000Z",
-          "ground": "St. Peters Ground",
-          "city": "Chennai",
-          "overs": 18,
-          "tournament": "KCC SELECT MINI TOURNAMENT - 7",
-          "team_a": "Udhaya Cricket Club",
-          "team_b": "KCC SELECT",
-          "team_a_score": "114/5",
-          "team_b_score": "115/6",
-          "result": "KCC SELECT won by 4 wickets",
-          "ball_type": "LEATHER",
-          "url": "https://cricheroes.com/scorecard/27152552",
-          "batting": "Did not bat",
-          "bowling": "Did not bowl",
           "awards": []
         }
       ]
