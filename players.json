@@ -7,14 +7,35 @@
       "role": "All-rounder",
       "bio": "Plays for Udhaya Cricket Club \u2014 leather-ball stats only, synced from CricHeroes.",
       "cricheroes_url": "https://cricheroes.com/player-profile/15472519/naresh-dhanasekaran",
-      "matches": 158,
-      "runs": 3703,
+      "matches": 159,
+      "runs": 3759,
       "wickets": 97,
-      "average": 26.26,
+      "average": 26.47,
       "highest_score": "131*",
       "best_bowling": "4/10",
-      "last_synced": "2026-12-15T00:12:18Z",
+      "last_synced": "2026-12-21T13:59:45Z",
       "leather_matches": [
+        {
+          "id": 29026041,
+          "date": "2026-12-19T02:32:52.000Z",
+          "ground": "S2k Ground",
+          "city": "Chennai",
+          "overs": 25,
+          "tournament": "S2K CRICKET GROUNDS WARMUP UP MATCHES  (JAN 2026)",
+          "team_a": "T16 11s",
+          "team_b": "Flash Fire",
+          "team_a_score": "203/5",
+          "team_b_score": "180/6",
+          "result": "T16 11s won by 23 runs",
+          "ball_type": "LEATHER",
+          "url": "https://cricheroes.com/scorecard/29026041",
+          "batting": "56 (39)",
+          "bowling": "Did not bowl",
+          "awards": [
+            "Best batter",
+            "Player of the match"
+          ]
+        },
         {
           "id": 28746713,
           "date": "2026-12-06T04:53:42.000Z",
@@ -86,24 +107,6 @@
           "batting": "0 (7)",
           "bowling": "0/12 (2 ov)",
           "awards": []
-        },
-        {
-          "id": 27613079,
-          "date": "2026-10-11T04:53:14.000Z",
-          "ground": "Ocf Ground",
-          "city": "Avadi",
-          "overs": 20,
-          "tournament": "Individual Match",
-          "team_a": "Udhaya Cricket Club",
-          "team_b": "Badmash Cricket Team Avadi",
-          "team_a_score": "161/7",
-          "team_b_score": "162/4",
-          "result": "Badmash Cricket Team Avadi won by 6 wickets",
-          "ball_type": "LEATHER",
-          "url": "https://cricheroes.com/scorecard/27613079",
-          "batting": "10",
-          "bowling": "1/10 (2 ov)",
-          "awards": []
         }
       ]
     },
@@ -120,7 +123,7 @@
       "average": 28.05,
       "highest_score": "82*",
       "best_bowling": "3/11",
-      "last_synced": "2026-12-15T00:12:25Z",
+      "last_synced": "2026-12-21T13:59:50Z",
       "leather_matches": [
         {
           "id": 28806502,
@@ -226,14 +229,32 @@
       "role": "Batsman",
       "bio": "Plays for Udhaya Cricket Club \u2014 leather-ball stats only, synced from CricHeroes.",
       "cricheroes_url": "https://cricheroes.com/player-profile/8949070/ramu",
-      "matches": 18,
-      "runs": 211,
+      "matches": 19,
+      "runs": 222,
       "wickets": 0,
-      "average": 21.1,
+      "average": 20.18,
       "highest_score": "55*",
       "best_bowling": "0/4",
-      "last_synced": "2026-12-15T00:12:28Z",
+      "last_synced": "2026-12-21T13:59:53Z",
       "leather_matches": [
+        {
+          "id": 29071327,
+          "date": "2026-12-20T03:25:25.000Z",
+          "ground": "Cvrde Cricket Ground",
+          "city": "Avadi",
+          "overs": 25,
+          "tournament": "Individual Match",
+          "team_a": "CVRDE Cricket Club",
+          "team_b": "AVADI AVENGERS",
+          "team_a_score": "195/8",
+          "team_b_score": "155/9",
+          "result": "CVRDE Cricket Club won by 40 runs",
+          "ball_type": "LEATHER",
+          "url": "https://cricheroes.com/scorecard/29071327",
+          "batting": "11 (15)",
+          "bowling": "Did not bowl",
+          "awards": []
+        },
         {
           "id": 28806502,
           "date": "2026-12-13T02:34:27.000Z",
@@ -307,24 +328,6 @@
           "batting": "Did not bat",
           "bowling": "Did not bowl",
           "awards": []
-        },
-        {
-          "id": 26781218,
-          "date": "2026-08-23T09:14:00.000Z",
-          "ground": "Ocf Ground",
-          "city": "Avadi",
-          "overs": 20,
-          "tournament": "Individual Match",
-          "team_a": "OCF 11",
-          "team_b": "Udhaya Cricket Club",
-          "team_a_score": "184/6",
-          "team_b_score": "132/8",
-          "result": "OCF 11 won by 52 runs",
-          "ball_type": "LEATHER",
-          "url": "https://cricheroes.com/scorecard/26781218",
-          "batting": "22 (25)",
-          "bowling": "Did not bowl",
-          "awards": []
         }
       ]
     },
@@ -341,7 +344,7 @@
       "average": 6.92,
       "highest_score": "30",
       "best_bowling": "2/14",
-      "last_synced": "2026-12-15T00:12:31Z",
+      "last_synced": "2026-12-21T13:59:56Z",
       "leather_matches": [
         {
           "id": 28746713,
@@ -448,7 +451,7 @@
       "average": 14.67,
       "highest_score": "20*",
       "best_bowling": "2/11",
-      "last_synced": "2026-12-15T00:12:33Z",
+      "last_synced": "2026-12-21T13:59:58Z",
       "leather_matches": [
         {
           "id": 26896109,
@@ -549,14 +552,32 @@
       "role": "All-rounder",
       "bio": "Plays for Udhaya Cricket Club \u2014 leather-ball stats only, synced from CricHeroes.",
       "cricheroes_url": "https://cricheroes.com/player-profile/22758369/kamal",
-      "matches": 72,
-      "runs": 449,
+      "matches": 73,
+      "runs": 455,
       "wickets": 6,
-      "average": 12.14,
+      "average": 11.97,
       "highest_score": "36*",
       "best_bowling": "4/22",
-      "last_synced": "2026-12-15T00:12:36Z",
+      "last_synced": "2026-12-21T14:00:01Z",
       "leather_matches": [
+        {
+          "id": 29071327,
+          "date": "2026-12-20T03:25:25.000Z",
+          "ground": "Cvrde Cricket Ground",
+          "city": "Avadi",
+          "overs": 25,
+          "tournament": "Individual Match",
+          "team_a": "CVRDE Cricket Club",
+          "team_b": "AVADI AVENGERS",
+          "team_a_score": "195/8",
+          "team_b_score": "155/9",
+          "result": "CVRDE Cricket Club won by 40 runs",
+          "ball_type": "LEATHER",
+          "url": "https://cricheroes.com/scorecard/29071327",
+          "batting": "6 (21)",
+          "bowling": "Did not bowl",
+          "awards": []
+        },
         {
           "id": 28746713,
           "date": "2026-12-06T04:53:42.000Z",
@@ -628,24 +649,6 @@
           "batting": "11* (16)",
           "bowling": "Did not bowl",
           "awards": []
-        },
-        {
-          "id": 25209907,
-          "date": "2026-06-07T04:38:24.000Z",
-          "ground": "Strike Riders SRCC Ground, Pattabiram",
-          "city": "Avadi",
-          "overs": 20,
-          "tournament": "Individual Match",
-          "team_a": "Udhaya Cricket Club",
-          "team_b": "Strike Riders SRCC",
-          "team_a_score": "156/9",
-          "team_b_score": "120/7",
-          "result": "Udhaya Cricket Club won by 36 runs",
-          "ball_type": "LEATHER",
-          "url": "https://cricheroes.com/scorecard/25209907",
-          "batting": "6* (11)",
-          "bowling": "Did not bowl",
-          "awards": []
         }
       ]
     },
@@ -656,14 +659,32 @@
       "role": "All-rounder",
       "bio": "Plays for Udhaya Cricket Club \u2014 leather-ball stats only, synced from CricHeroes.",
       "cricheroes_url": "https://cricheroes.com/player-profile/8948065/saravanan-ucc",
-      "matches": 111,
-      "runs": 316,
-      "wickets": 95,
-      "average": 11.29,
+      "matches": 112,
+      "runs": 317,
+      "wickets": 96,
+      "average": 11.32,
       "highest_score": "31*",
       "best_bowling": "3/11",
-      "last_synced": "2026-12-15T00:12:40Z",
+      "last_synced": "2026-12-21T14:00:04Z",
       "leather_matches": [
+        {
+          "id": 29071327,
+          "date": "2026-12-20T03:25:25.000Z",
+          "ground": "Cvrde Cricket Ground",
+          "city": "Avadi",
+          "overs": 25,
+          "tournament": "Individual Match",
+          "team_a": "CVRDE Cricket Club",
+          "team_b": "AVADI AVENGERS",
+          "team_a_score": "195/8",
+          "team_b_score": "155/9",
+          "result": "CVRDE Cricket Club won by 40 runs",
+          "ball_type": "LEATHER",
+          "url": "https://cricheroes.com/scorecard/29071327",
+          "batting": "1* (7)",
+          "bowling": "1/22 (5 ov)",
+          "awards": []
+        },
         {
           "id": 28806502,
           "date": "2026-12-13T02:34:27.000Z",
@@ -734,24 +755,6 @@
           "url": "https://cricheroes.com/scorecard/27489069",
           "batting": "29",
           "bowling": "1/29 (3 ov)",
-          "awards": []
-        },
-        {
-          "id": 27330097,
-          "date": "2026-09-27T01:59:00.000Z",
-          "ground": "Rc Police",
-          "city": "Avadi",
-          "overs": 20,
-          "tournament": "Individual Match",
-          "team_a": "Udhaya Cricket Club",
-          "team_b": "Rc Police Boys",
-          "team_a_score": "178/8",
-          "team_b_score": "158/10",
-          "result": "Udhaya Cricket Club won by 20 runs",
-          "ball_type": "LEATHER",
-          "url": "https://cricheroes.com/scorecard/27330097",
-          "batting": "42",
-          "bowling": "2/42 (3 ov)",
           "awards": []
         }
       ]
